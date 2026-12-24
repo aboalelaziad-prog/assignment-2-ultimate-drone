@@ -1,0 +1,874 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+li {
+  padding: 0;
+  list-style-type: none;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+.container {
+  width: 85%;
+  margin-inline: auto;
+}
+.navpar {
+  display: flex;
+  position: fixed;
+  z-index: 99999999;
+  top: 0;
+  right: 0;
+  left: 0;
+  background-color: aliceblue;
+}
+.navpar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border: 1px solid rgba(195, 159, 159, 0.319);
+}
+.navpar .logo {
+  display: flex;
+  align-items: center;
+}
+.navpar .logo h2 {
+  font-family: Arial, Helvetica, sans-serif;
+}
+.navpar ul {
+  display: flex;
+  gap: 30px;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 10px;
+}
+.navpar ul li a {
+  transition: 0.5s;
+}
+.navpar ul li a:hover {
+  color: blueviolet;
+  text-decoration: underline;
+}
+.navpar .logo img {
+  width: 30px;
+  background-color: blueviolet;
+  box-sizing: content-box;
+  border-radius: 10px;
+  margin: 15px;
+  padding: 10px;
+}
+
+.hero-section .container {
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+.hero-section .container .card {
+  width: 600px;
+  height: 550px;
+  position: relative;
+  border-radius: 40px;
+}
+
+.hero-section .container .card img {
+  width: 100%;
+  height: 100%;
+  padding: 25px;
+  border: 2px solid rgba(195, 159, 159, 0.319);
+  border-radius: 40px;
+}
+.hero-section .container .card .layer {
+  background-color: blueviolet;
+  color: white;
+  border-radius: 50px;
+  padding: 5px 10px;
+  position: absolute;
+  z-index: 1;
+  top: 40px;
+  left: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero-section .container .card .content span {
+  background-color: rgba(149, 79, 214, 0.671);
+  color: white;
+  border-radius: 50px;
+  padding: 5px 10px;
+  margin-right: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.hero-section .container .card h1 span {
+  color: blueviolet;
+  background-color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero-section .container .card h1 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 50px;
+}
+.hero-section .container .card p {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  line-height: 2;
+}
+.hero-section .container .card .price {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.hero-section .container .card .price .new-price {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 40px;
+  font-weight: 600;
+}
+.hero-section .container .card .price .old-price {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 30px;
+  font-weight: 400;
+}
+.hero-section .container .card .price .descount {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgb(198, 186, 186);
+  color: brown;
+  border-radius: 50px;
+  padding: 5px 10px;
+}
+
+.hero-section .container .card .button1 {
+  width: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: blueviolet;
+  color: white;
+  border-radius: 30px;
+  padding: 10px 60px;
+  position: absolute;
+  right: 0;
+  left: 0;
+  border: none;
+  transition: 0.3s;
+  cursor: pointer;
+}
+.hero-section .container .card .button1:hover {
+  transform: scale(1.05, 1.05);
+}
+.hero-section .container .card .button2 {
+  width: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  color: black;
+  border-radius: 30px;
+  padding: 10px 60px;
+  position: absolute;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  border: 2px solid rgba(195, 159, 159, 0.319);
+  transition: 0.3s;
+  cursor: pointer;
+}
+.hero-section .container .card .button2:hover {
+  transform: scale(1.05, 1.05);
+}
+
+.hero-section .container .card .button1 p {
+  font-weight: 600;
+}
+
+.hero-section .container .card .button2 p {
+  font-weight: 600;
+}
+.section-two {
+  background-color: aliceblue;
+}
+.section-two h2 {
+  text-align: center;
+}
+#left {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 30px;
+}
+#right {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 30px;
+  color: blueviolet;
+}
+#pragraf {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  text-align: center;
+}
+.section-two .container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  position: relative;
+}
+.section-two .container .card {
+  width: calc(33.333% - (60px / 3));
+  background-color: white;
+  transition: 0.5s;
+  padding: 40px;
+  border-radius: 30px;
+}
+.section-two .container .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 8px 20px #7e1010cb;
+}
+.section-two .container .card img {
+  width: 30px;
+  background-color: rgba(154, 181, 204, 0.366);
+
+  padding: 10px;
+  box-sizing: content-box;
+  border-radius: 20px;
+}
+.section-two .container .card span {
+  font-family: Arial, Helvetica, sans-serif;
+  color: blueviolet;
+  text-align: start;
+  font-weight: 550;
+}
+.section-two .container .card h2 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 550;
+  text-align: start;
+}
+.section-two .container .card p {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+}
+.section-two .container .card h2 span {
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(185, 3, 198);
+  font-weight: 800;
+  text-align: start;
+}
+.section-two .last-div {
+  flex-basis: 100%;
+  background-color: blueviolet;
+  padding: 30px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+.section-two .last-div .content1 span {
+  color: whitesmoke;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 600;
+}
+.section-two .last-div .content1 h2 {
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: start;
+  margin: 15px 0;
+}
+.section-two .last-div .content1 p {
+  color: whitesmoke;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.section-two .last-div button {
+  background-color: white;
+  color: blueviolet;
+  border-radius: 30px;
+  padding: 0 15px;
+  border: none;
+}
+.section-two .last-div button p {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 20px;
+}
+.section-two .last-div button:hover {
+  background-color: whitesmoke;
+}
+#section-three-left {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 30px;
+}
+.section-three h2 {
+  text-align: center;
+}
+.section-three .container {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  margin-bottom: 50px;
+}
+.section-three .container .left-part {
+  background-color: white;
+  width: calc(40% - (20px));
+  height: 550px;
+  border: 2px solid rgba(195, 159, 159, 0.319);
+  border-radius: 30px;
+}
+.section-three .container .right-part {
+  width: calc(60% - (20px));
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.section-three .container .left-part .content {
+  position: relative;
+  top: 20px;
+  height: 300px;
+  text-align: center;
+}
+.section-three .container .left-part .content h2 {
+  margin-bottom: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 60px;
+  font-weight: 600;
+}
+.section-three .container .left-part .content span {
+  font-size: 25px;
+  color: black;
+}
+
+.section-three .container .left-part .content p {
+  margin-top: 15px;
+  margin-bottom: 30px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.section-three .container .left-part .content .rating-row1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.section-three .container .left-part .content .rating-row1 span:first-child {
+  color: black;
+
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.section-three .container .left-part .content .rating-row1 .bar {
+  width: 200px;
+  height: 10px;
+  background-color: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 0px 10px;
+}
+
+.section-three .container .left-part .content .rating-row1 .bar .progress {
+  width: 78%;
+  height: 100%;
+  background-color: gold;
+  border-radius: 10px;
+}
+
+.section-three .container .left-part .content .rating-row2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.section-three .container .left-part .content .rating-row2 span:first-child {
+  color: black;
+
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.section-three .container .left-part .content .rating-row2 .bar {
+  width: 200px;
+  height: 10px;
+  background-color: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 0px 10px;
+}
+
+.section-three .container .left-part .content .rating-row2 .bar .progress {
+  width: 15%;
+  height: 100%;
+  background-color: gold;
+  border-radius: 10px;
+}
+
+.section-three .container .left-part .content .rating-row3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.section-three .container .left-part .content .rating-row3 span:first-child {
+  color: black;
+
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.section-three .container .left-part .content .rating-row3 .bar {
+  width: 200px;
+  height: 10px;
+  background-color: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 0px 10px;
+}
+
+.section-three .container .left-part .content .rating-row3 .bar .progress {
+  width: 5%;
+  height: 100%;
+  background-color: gold;
+  border-radius: 10px;
+}
+
+.section-three .container .left-part .content .rating-row4 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.section-three .container .left-part .content .rating-row4 span:first-child {
+  color: black;
+
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.section-three .container .left-part .content .rating-row4 .bar {
+  width: 200px;
+  height: 10px;
+  background-color: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 0px 10px;
+}
+
+.section-three .container .left-part .content .rating-row4 .bar .progress {
+  width: 1.5%;
+  height: 100%;
+  background-color: gold;
+  border-radius: 10px;
+}
+
+.section-three .container .left-part .content .rating-row5 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.section-three .container .left-part .content .rating-row5 span:first-child {
+  color: black;
+
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.section-three .container .left-part .content .rating-row5 .bar {
+  width: 200px;
+  height: 10px;
+  background-color: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 0px 10px;
+}
+
+.section-three .container .left-part .content .rating-row5 .bar .progress {
+  width: 0.5%;
+  height: 100%;
+  background-color: gold;
+  border-radius: 10px;
+}
+.section-three .container .left-part .content hr {
+  margin: 10px 20px;
+}
+.section-three .container .left-part .content .total-rate {
+  display: flex;
+  justify-content: space-around;
+}
+.section-three .container .left-part .content .total-rate h2 {
+  font-size: 40px;
+}
+.section-three .container .right-part .review {
+  background-color: white;
+  padding: 30px;
+  border: 2px solid rgba(195, 159, 159, 0.319);
+  border-radius: 30px;
+}
+.section-three .container .right-part .review .review-sections {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.section-three
+  .container
+  .right-part
+  .review
+  .review-sections
+  .user-information {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.section-three
+  .container
+  .right-part
+  .review
+  .review-sections
+  .user-information
+  .avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.user-details h3 {
+  font-family: Arial, Helvetica, sans-serif;
+}
+.user-details p {
+  font-family: Arial, Helvetica, sans-serif;
+}
+.user-details .rating span {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.stars {
+  color: #f59e0b;
+  font-size: 10px;
+}
+
+.review-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.verified {
+  background-color: #ede9fe;
+  color: #5b21b6;
+  padding: 6px 12px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.review-date {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.text {
+  line-height: 1.6;
+  color: #374151;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.right-part button {
+  padding: 20px;
+  border: none;
+  border-radius: 30px;
+  background-color: blueviolet;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.right-part button {
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  border: 2px solid blueviolet;
+  font-size: 20px;
+}
+.right-part button:hover {
+  background-color: white;
+  color: blueviolet;
+}
+
+.section-four {
+  background-color: aliceblue;
+  padding-bottom: 50px;
+}
+#section-four-left {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 30px;
+}
+.section-four h2 {
+  text-align: center;
+}
+
+.section-four .container {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  position: relative;
+  padding-bottom: 50px;
+}
+.section-four .container .card {
+  width: calc(25% - (60px / 4));
+  background-color: white;
+  border: 2px solid rgba(195, 159, 159, 0.319);
+  transition: 0.5s;
+  padding: 40px;
+  border-radius: 30px;
+  position: relative;
+}
+.section-four .container .card img {
+  border-radius: 30px;
+  transition: 0.3s;
+}
+.section-four .container .card img:hover {
+  transform: scale(1.04, 1.04);
+}
+.section-four .container .card .layer1 {
+  background-color: indianred;
+  color: white;
+  border-radius: 50px;
+  padding: 5px 10px;
+  position: absolute;
+  margin: 15px;
+  z-index: 1;
+  top: 40px;
+  left: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.section-four .container .card h2 {
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: start;
+}
+.section-four .container .card .price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 25px;
+}
+.section-four .container .card .price h2 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 600;
+}
+.section-four .container .card .price button {
+  font-family: Arial, Helvetica, sans-serif;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 20px;
+  background-color: blueviolet;
+  color: white;
+  cursor: pointer;
+}
+
+.section-four .container .card p {
+  font-family: Arial, Helvetica, sans-serif;
+}
+.section-four .container .card .layer2 {
+  background-color: rgb(48, 212, 48);
+  color: white;
+  border-radius: 50px;
+  padding: 5px 10px;
+  position: absolute;
+  margin: 15px;
+  z-index: 1;
+  top: 40px;
+  left: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.section-four .container .card .layer3 {
+  background-color: rgb(18, 96, 122);
+  color: white;
+  border-radius: 50px;
+  padding: 5px 10px;
+  position: absolute;
+  margin: 15px;
+  z-index: 1;
+  top: 40px;
+  left: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.section-four .container .card .layer4 {
+  background-color: orange;
+  color: white;
+  border-radius: 50px;
+  padding: 5px 10px;
+  position: absolute;
+  margin: 15px;
+  z-index: 1;
+  top: 40px;
+  left: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.view {
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  color: blueviolet;
+  border: 2px solid blueviolet;
+  border-radius: 30px;
+  padding: 10px 20px;
+  transition: 0.3s;
+  cursor: pointer;
+  margin: 30px auto;
+  font-size: 20px;
+  font-weight: 600;
+}
+.view:hover {
+  color: white;
+  background-color: blueviolet;
+}
+.section-five {
+  background-color: rgb(3, 3, 39);
+  padding-bottom: 50px;
+  padding-top: 50px;
+}
+.section-five .container {
+  display: flex;
+  gap: 30px;
+}
+
+.section-five .container .left .logo {
+  display: flex;
+  gap: 10px;
+  justify-content: start;
+  align-items: center;
+}
+.section-five .container .left {
+  width: calc(25% - 15px);
+  margin-bottom: 35px;
+}
+.section-five .container .right {
+  width: calc(75% - 15px);
+}
+
+.section-five .container .left .logo img {
+  width: 30px;
+  background-color: blueviolet;
+  padding: 10px;
+  box-sizing: content-box;
+  border-radius: 10px;
+}
+.section-five .container .left .logo h2 {
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+.section-five .container .left .logo p {
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+.section-five .container .left p {
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  line-height: 2;
+}
+.section-five .container .left .list ul {
+  display: flex;
+  gap: 15px;
+}
+.section-five .container .left .list ul li img {
+  width: 20px;
+  background-color: rgb(44, 43, 43);
+  padding: 10px;
+  box-sizing: content-box;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.section-five .container .left .list ul .li1 img:hover {
+  background-color: blue;
+}
+.section-five .container .left .list ul .li2 img:hover {
+  background-color: rgb(36, 163, 205);
+}
+.section-five .container .left .list ul .li3 img:hover {
+  background-color: rgb(229, 70, 70);
+}
+.section-five .container .left .list ul .li4 img:hover {
+  background-color: red;
+}
+
+.section-five .container .right {
+  display: flex;
+  gap: 250px;
+  margin-bottom: 35px;
+}
+.section-five .container .right .card h3 {
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  padding-bottom: 10px;
+}
+
+.section-five .container .right .card p {
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgba(255, 255, 255, 0.389);
+  transition: 0.3s;
+  padding-top: 20px;
+}
+.section-five .container .right .card p:hover {
+  color: white;
+}
+.hr {
+  color: rgba(84, 73, 73, 0.607);
+  width: 85%;
+  margin-inline: auto;
+}
+.section-five .container .last-div {
+  display: flex;
+  margin-top: 30px;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+.section-five .container .last-div p {
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+.last-div ul {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.last-div ul li img {
+  width: 60px;
+  background-color: white;
+  padding: 10px;
+  box-sizing: content-box;
+  border-radius: 20px;
+}
